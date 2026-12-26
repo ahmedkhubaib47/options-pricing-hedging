@@ -1,0 +1,19 @@
+{
+  "contract": "S=K=100,T=1,r=3%,sigma=20% (illustrative, labeled synthetic parameters)",
+  "bs_call": 9.4134,
+  "bs_put": 6.458,
+  "binomial_eu_500": 9.4094,
+  "binomial_american_put_500": 6.7411,
+  "mc_call": 9.4375,
+  "mc_se": 0.0317,
+  "greeks": {
+    "delta_call": 0.5987,
+    "gamma": 0.0193,
+    "vega": 38.6668,
+    "theta_call": -5.3804,
+    "rho_call": 50.4572
+  },
+  "hedge_pnl_realvol30_hedge20_mean": -3.986,
+  "hedge_pnl_realvol20_hedge20_mean": 0.024,
+  "hedge_pnl_realvol20_sd": 0.455
+}
