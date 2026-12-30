@@ -53,3 +53,7 @@ Futures, and Other Derivatives, 11th ed.
 
 ## Citation
 See `CITATION.cff`.
+
+## License
+
+Code: MIT — see `LICENSE`.
